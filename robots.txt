@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://dorahonor.me/sitemap.xml
+Sitemap: https://dorahonor.moe/sitemap.xml
